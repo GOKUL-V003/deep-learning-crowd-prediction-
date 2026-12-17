@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Vite / TypeScript caches
+.vite/
+tsconfig.tsbuildinfo
+
+# Python backend
+backend/__pycache__/
+backend/*.pyc
+backend/.venv/
+venv/
+*.pt
+*.onnx
+
+# Environment & IDE
+.env
+.env.*
+.DS_Store
+Thumbs.db
